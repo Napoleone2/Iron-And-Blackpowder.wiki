@@ -5,18 +5,18 @@ This is the homepage of the Iron and Blackpowder wiki, here you can learn anythi
 ## The Map
 
 The map is the central, most important part of the game, you'll be looking at it the most.
-The map is composed of a terrain layer in the background, as well as several [countries](url) overlayed on top. There are also different [cities](url) scattered across the map that you can select and inspect.
+The map is composed of a terrain layer in the background, as well as several countries overlayed on top. There are also different cities scattered across the map that you can select and inspect.
 
 ## Countries
 
 Countries are essential, without a country, you cannot play. There are 7 countries in the game:
-- The Jomwan of Macklostan
-- The Glopistan Theocracy
-- The Kingdom of Lleida
-- Olisbon
-- The Kingdom of Algarvorum
-- The Adherbal Empire
-- Montagrand
+- [The Jomwan of Macklostan](The-Jomwan-of-Macklostan)
+- [The Glopistan Theocracy](The-Glopistan-Theocracy)
+- [The Kingdom of Lleida](The-Kingdom-of-Lleida)
+- [Olisbon](Olisbon)
+- [The Kingdom of Algarvorum](The-Kingdom-of-Algarvorum)
+- [The Adherbal Empire](The-Adherbal-Empire)
+- [Montagrand](Montagrand)
 
 ## Cities
 
