@@ -2,9 +2,26 @@
 
 This is the homepage of the Iron and Blackpowder wiki, here you can learn anything you need to play Iron and Blackpowder.
 
-## [The Map](https://github.com/Napoleone2/Iron-And-Blackpowder/wiki/The-Map)
+## The Map
 
+The map is the central, most important part of the game, you'll be looking at it the most.
+The map is composed of a terrain layer in the background, as well as several [countries](url) overlayed on top. There are also different [cities](url) scattered across the map that you can select and inspect.
 
-<img width="1366" height="768" alt="Capture d’écran (135)" src="https://github.com/user-attachments/assets/9b1b5767-96e5-4e63-9234-e102555038b7" />
-<img width="1366" height="768" alt="Capture d’écran (94)" src="https://github.com/user-attachments/assets/b7f931d5-0e07-44f2-a756-00a6f9eaf373" />
-<img width="1366" height="768" alt="Capture d’écran (116)" src="https://github.com/user-attachments/assets/e4c644ce-246f-41fc-93ea-de2e3aaef5ea" />
+## Countries
+
+Countries are essential, without a country, you cannot play. There are 7 countries in the game:
+- The Jomwan of Macklostan
+- The Glopistan Theocracy
+- The Kingdom of Lleida
+- Olisbon
+- The Kingdom of Algarvorum
+- The Adherbal Empire
+- Montagrand
+
+## Cities
+
+Cities are the points you can see on the map, they can be selected and inspected on the map. There are 42 cities on the map.
+
+## Politics
+## Economy
+## Research
